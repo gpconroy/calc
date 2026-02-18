@@ -1,0 +1,22 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#60a5fa;
+  --muted:#94a3b8;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071021 0%, #071b2b 100%);color:#e6eef8;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem}
+.card{width:100%;max-width:420px;background:rgba(255,255,255,0.03);padding:1.25rem;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+h1{margin:0 0 0.75rem 0;font-size:1.1rem}
+.calc-card{max-width:360px}
+
+.calculator{display:flex;flex-direction:column;gap:0.75rem}
+.display{background:rgba(0,0,0,0.25);padding:1rem;border-radius:8px;font-size:1.6rem;text-align:right;min-height:48px;display:flex;align-items:center;justify-content:flex-end}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:0.5rem}
+.key{padding:0.9rem;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit;font-size:1rem;cursor:pointer}
+.key.zero{grid-column:span 2}
+.key.op{background:rgba(255,255,255,0.02)}
+.key.func{background:rgba(255,255,255,0.015);color:var(--muted)}
+.primary{background:var(--accent);color:#041025;border:none;padding:.6rem .9rem;border-radius:8px;cursor:pointer}
+.equals{grid-column:span 1;}
+.hint{display:block;margin-top:.5rem;color:var(--muted);font-size:.85rem}
